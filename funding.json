@@ -1,0 +1,60 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "owner",
+    "name": "Yunpeng Li (leotyndale)",
+    "email": "leotyndale@gmail.com",
+    "description": "Independent open-source software maintainer and mobile/AI systems engineer in Beijing, China. Creator and maintainer of EnFloatingView (1,220+ GitHub stars, MIT-licensed permissionless in-app floating view library for Android across OEM ROMs) and other developer productivity and open-science tools.",
+    "webpageUrl": {
+      "url": "https://github.com/BathWarmth/EnFloatingView"
+    }
+  },
+  "projects": [
+    {
+      "guid": "enfloatingview",
+      "name": "EnFloatingView",
+      "description": "Zero-permission in-app floating window library for Android supporting all major OEM ROMs and manufacturers without requiring SYSTEM_ALERT_WINDOW overlay permission. Widely adopted across Chinese and global Android applications (1,220+ GitHub stars, MIT licensed).",
+      "webpageUrl": {
+        "url": "https://github.com/BathWarmth/EnFloatingView"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/BathWarmth/EnFloatingView"
+      },
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "android",
+        "ui-library",
+        "mobile",
+        "java",
+        "kotlin"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "direct-bank-grant",
+        "type": "bank",
+        "description": "International wire / institutional FOSS grant disbursement. Contact leotyndale@gmail.com for verified individual bank account and tax residency documentation upon grant approval."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "enfloatingview-modernization-2027",
+        "status": "active",
+        "name": "Android 15/16 Edge-to-Edge & Jetpack Compose Modernization Grant",
+        "description": "Fund dedicated maintenance to modernize EnFloatingView for Android 15/16 edge-to-edge insets, Kotlin Multiplatform/Jetpack Compose interoperability, automated OEM compatibility testing, and Maven Central release automation.",
+        "amount": 5000,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": [
+          "direct-bank-grant"
+        ]
+      }
+    ]
+  }
+}
