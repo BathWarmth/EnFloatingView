@@ -44,7 +44,7 @@
     ],
     "plans": [
       {
-        "guid": "enfloatingview-modernization-2027",
+        "guid": "enfloatingview-2027",
         "status": "active",
         "name": "Android 15/16 Edge-to-Edge & Jetpack Compose Modernization Grant",
         "description": "Fund dedicated maintenance to modernize EnFloatingView for Android 15/16 edge-to-edge insets, Kotlin Multiplatform/Jetpack Compose interoperability, automated OEM compatibility testing, and Maven Central release automation.",
