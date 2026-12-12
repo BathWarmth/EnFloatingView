@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "EnFloatingView"
+SPDX-PackageSupplier = "Yunpeng Li <leotyndale@gmail.com>"
+SPDX-PackageDownloadLocation = "https://github.com/BathWarmth/EnFloatingView"
+
+[[annotations]]
+path = "**"
+precedence = "override"
+SPDX-FileCopyrightText = "2018-2026 Yunpeng Li <leotyndale@gmail.com>"
+SPDX-License-Identifier = "MIT"
