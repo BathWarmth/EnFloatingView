@@ -227,3 +227,11 @@ FloatingView.get()
 | [**EnCrashWhiteList**](https://github.com/leotyndale/EnCrashWhiteList) | 根治 ROM 崩溃问题，Android Crash 白名单异常处理方案 | ![Stars](https://img.shields.io/github/stars/leotyndale/EnCrashWhiteList?style=flat-square&color=f59e0b) |
 | [**EnDebugBubble**](https://github.com/leotyndale/EnDebugBubble) | 应用内悬浮调试气泡入口，实时内存监控与开关配置 | ![Stars](https://img.shields.io/github/stars/leotyndale/EnDebugBubble?style=flat-square&color=f59e0b) |
 
+
+---
+
+### 致谢（Acknowledgments）
+
+[![Bugsnag](https://img.shields.io/badge/Error%20Monitoring-Bugsnag-4949E4?style=flat-square&logo=bugsnag&logoColor=white)](https://www.bugsnag.com)
+
+Thanks to [Bugsnag](https://www.bugsnag.com) for supporting open-source error monitoring.
